@@ -4,7 +4,7 @@
 > **Team:** BUG HUNTERS  
 > **Live Deployment:** [https://protoforge-ai-tau.vercel.app](https://protoforge-ai-tau.vercel.app)  
 > **API Endpoint:** [https://protoforge-ai-tau.vercel.app/api/assistant](https://protoforge-ai-tau.vercel.app/api/assistant)  
-> **Repository:** [https://github.com/shuraim19/CHAKRAVYUH-BUG_HUNTERS-129](https://github.com/shuraim19/CHAKRAVYUH-BUG_HUNTERS-129)  
+> **Repository:** [https://github.com/Shuraim08/CHAKRAVYUH-BUG_HUNTERS-129](https://github.com/Shuraim08/CHAKRAVYUH-BUG_HUNTERS-129)  
 
 ProtoForge AI is a browser-based engineering IDE for electronics, embedded systems, and IoT education. It combines an extensible component registry, interactive electronics canvas, undirected pin-to-pin wiring, electrical netlist validation, a deterministic functional simulation engine (Automatic Street Light experiment), and an educational Google Gemini engineering assistant with human-in-the-loop reviewed code proposals.
 
